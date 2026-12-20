@@ -3,7 +3,7 @@
   <Name>Brave-Origin</Name>
   <Repository>ghcr.io/shoyrock/brave-origin:latest</Repository>
   <Registry>https://github.com/shoyrock/Brave-Origin/pkgs/container/brave-origin</Registry>
-  <Icon>https://cdn.store.brave.com/27288513509c0d1081560c3cd499ad127b8e59fafbc40a2fc6025b79b024d4c7.png</Icon>
+  <Icon>https://raw.githubusercontent.com/shoyrock/Brave-Origin/main/images/shared-brave-origin-icon.png</Icon>
   <Network>bridge</Network>
   <Privileged>false</Privileged>
   <ExtraParams>--security-opt seccomp=unconfined --security-opt no-new-privileges=true --shm-size=1g --pids-limit 2048</ExtraParams>
